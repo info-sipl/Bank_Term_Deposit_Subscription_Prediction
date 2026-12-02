@@ -1,2 +1,2 @@
 # Bank_Term_Deposit_Subscription_Prediction
-This is the source code for a project for bank term deposit subscription prediction. 
+The source code (Colab Notebook) and dataset are uploaded into the repo.
